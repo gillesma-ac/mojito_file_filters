@@ -1,4 +1,4 @@
-# Mojito – Advanced File Filters
+# Mojito – Tag Filters
 
 Mojito erweitert das Schlagwortmenü der Dateien-App in Nextcloud 35. Die App zeigt, wie viele Dateien der aktuellen Liste zu jedem Schlagwort passen. Sie berücksichtigt die Dateisuche sowie die Filter für Typ, Änderungsdatum und Personen.
 

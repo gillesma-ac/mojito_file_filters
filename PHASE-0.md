@@ -1,4 +1,4 @@
-# Mojito – Advanced File Filters
+# Mojito – Tag Filters
 
 ## Entscheidung
 
