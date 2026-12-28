@@ -1,0 +1,58 @@
+.mojito-menu {
+    width: min(18rem, 75vw);
+}
+
+.mojito-tags {
+    max-height: min(calc(9 * var(--default-clickable-area)), 55vh);
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    margin-top: var(--default-grid-baseline);
+}
+
+.mojito-tags .button-vue__text {
+    flex: 1;
+    white-space: normal;
+}
+
+.mojito-tag {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: calc(2 * var(--default-grid-baseline));
+    width: 100%;
+    font-variant-numeric: tabular-nums;
+}
+
+.mojito-tag > :first-child {
+    min-width: 0;
+    overflow-wrap: anywhere;
+    text-align: start;
+}
+
+.mojito-tag > :last-child {
+    flex-shrink: 0;
+}
+
+.mojito-controls {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: var(--default-grid-baseline);
+    border-top: 1px solid var(--color-border);
+    padding-top: var(--default-grid-baseline);
+}
+
+.mojito-menu .mojito-controls .checkbox-radio-switch__content {
+    flex-direction: row-reverse;
+}
+
+/* Center the single-line label and toggle without the default icon offset. */
+.mojito-menu .mojito-controls .checkbox-radio-switch-switch .checkbox-radio-switch__content .checkbox-radio-switch__icon {
+    display: flex;
+    align-items: center;
+    margin-block: 0;
+}
+
+.mojito-menu .mojito-controls .checkbox-radio-switch__text {
+    display: block;
+    line-height: 1;
+}

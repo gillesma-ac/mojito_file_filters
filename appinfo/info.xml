@@ -1,0 +1,16 @@
+<?xml version="1.0"?>
+<info xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:noNamespaceSchemaLocation="https://apps.nextcloud.com/schema/apps/info.xsd">
+    <id>mojito_file_filters</id>
+    <name>Mojito – Advanced File Filters</name>
+    <summary>Contextual file tags</summary>
+    <description>Contextual tag filters and per-user folder navigation preferences for Nextcloud Files.</description>
+    <version>0.0.11</version>
+    <licence>agpl</licence>
+    <author>Mojito contributors</author>
+    <namespace>MojitoFileFilters</namespace>
+    <category>files</category>
+    <dependencies>
+        <nextcloud min-version="35" max-version="35"/>
+    </dependencies>
+</info>
