@@ -3,8 +3,12 @@
       xsi:noNamespaceSchemaLocation="https://apps.nextcloud.com/schema/apps/info.xsd">
     <id>mojito_file_filters</id>
     <name>Mojito – Tag Filters</name>
-    <summary>Contextual file tags</summary>
-    <description>Contextual tag filters and per-user folder navigation preferences for Nextcloud Files.</description>
+    <summary>Search tags, see file counts and combine filters with AND or OR</summary>
+    <description><![CDATA[Open the Tags menu in Nextcloud Files to see how many files match each tag. Mojito lists tags with matches first and updates the counts as you search for files or apply filters.
+
+Search for a tag by name. Select AND to find files with every selected tag, or OR to find files with any of them.
+
+In Files settings, turn on “Keep tags when changing folders” to carry your selection into the next folder. If you use the Personal Tags app, your personal tags appear alongside system tags.]]></description>
     <version>0.0.12</version>
     <licence>agpl</licence>
     <author>Mojito contributors</author>
